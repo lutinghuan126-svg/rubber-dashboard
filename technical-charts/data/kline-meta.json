@@ -1,52 +1,50 @@
 {
-  "source": "历史：新浪主力连续日K；2026-11-25、2026-11-26 与 2026-11-27：盘后正式稿/交易所官方快讯/日报收盘直接补入，不是新浪实抓",
+  "source": "历史：新浪主力连续日K；2026-11-25、2026-11-26、2026-11-27 与 2026-11-30：盘后正式稿/交易所官方快讯/日报收盘直接补入，不是新浪实抓",
   "contracts": {
     "RU": "RU0",
     "NR": "NR0",
     "BR": "BR0"
   },
   "timezone": "Asia/Shanghai",
-  "fetchStartedAt": "2026-11-27T15:46:22+08:00",
-  "fetchedAt": "2026-11-27T15:46:22+08:00",
-  "sha256": "d5363e88e2c51a293eacb5b968b3596b48a8534a9fd4a109971a3841c1fa8b72",
+  "fetchStartedAt": "2026-11-30T15:31:09+08:00",
+  "fetchedAt": "2026-11-30T15:31:09+08:00",
+  "sha256": "7188f2d39fa772dafd7d26491798312aff6cb3143744648ee87665c24ba27148",
   "latest": {
-    "RU": "2026-11-27",
-    "NR": "2026-11-27",
-    "BR": "2026-11-27"
+    "RU": "2026-11-30",
+    "NR": "2026-11-30",
+    "BR": "2026-11-30"
   },
   "counts": {
     "RU": 250,
     "NR": 250,
     "BR": 250
   },
-  "notice": "11月27日由盘后正式稿/交易所官方快讯/日报收盘直接补入完整日K（26日夜盘+27日日盘），不是新浪已更新；成交单位与历史一致为手，持仓/结算存元数据，不改变原OHLCV schema，不用结算价当收盘价，也不用新浪 RU0/RU2705 的 18900。连续合约今日仍跟踪 RU2701 / NR2701 / BR2701，不改为 RU2705。量价顶底与早期背离等原算法若仍排除当天，今日K不参与确认。",
+  "notice": "11月30日由盘后正式稿/交易所官方快讯/日报收盘直接补入完整日K（27日夜盘+30日日盘），不是新浪已更新；成交单位与历史一致为手，持仓/结算存元数据，不改变原OHLCV schema，不用结算价当收盘价，也不用新浪 RU0/RU2705 的 19085、NR0/NR2702 的 16225。连续合约今日仍跟踪 RU2701 / NR2701 / BR2701，不改为 RU2705 或 NR2702。量价顶底与早期背离等原算法若仍排除当天，今日K不参与确认。",
   "sinaFetchedAt": "2026-11-25T16:25:23+08:00",
-  "manualUpdatedAt": "2026-11-27T15:46:22+08:00",
+  "manualUpdatedAt": "2026-11-30T15:31:09+08:00",
   "fetchedAtMeaning": "本次官方补K写入时间；不是新浪抓取时间",
   "officialSupplement": {
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "session": "前夜盘 + 当日日盘完整日K；收盘价不使用结算价；不含今晚夜盘",
     "method": "人工授权：按盘后正式技术指标稿中的已完成日K直接补入；同日覆盖幂等、滚动250条；未向新浪取数",
     "inputSource": "盘后正式稿/交易所官方快讯/日报收盘",
     "excelCloseCrossCheck": {
       "RU": {
-        "officialDraftClose": 18830.0,
-        "klineClose": 18830.0,
-        "dailyReportWriterVerifiedClose": true,
+        "officialDraftClose": 19010.0,
+        "klineClose": 19010.0,
+        "dailyReportGroupConfirmedClose": true,
         "match": true
       },
       "NR": {
-        "officialDraftClose": 16055.0,
-        "klineClose": 16055.0,
-        "dailyReportWriterVerifiedClose": true,
-        "ohlcVolumeOiCrossCheckedByDailyWriter": false,
+        "officialDraftClose": 16245.0,
+        "klineClose": 16245.0,
+        "dailyReportGroupConfirmedClose": true,
         "match": true
       },
       "BR": {
-        "officialDraftClose": 15380.0,
-        "klineClose": 15380.0,
-        "dailyReportWriterVerifiedClose": true,
-        "ohlcVolumeOiCrossCheckedByDailyWriter": false,
+        "officialDraftClose": 15440.0,
+        "klineClose": 15440.0,
+        "dailyReportGroupConfirmedClose": true,
         "match": true
       },
       "excelFilesNotModified": true,
@@ -54,50 +52,124 @@
     },
     "sources": {
       "RU": {
-        "source": "盘后正式稿/交易所官方快讯/日报收盘",
         "contract": "RU2701",
         "continuous": "RU0",
-        "openInterest": 74595.0,
-        "settlement": 18715.0,
+        "openInterest": 68650.0,
+        "settlement": 18945.0,
         "volumeUnit": "手",
-        "dailyWriterVerification": "微信日报撰写者已按 15:00 官方收盘字段核对，与盘后正式稿一致；未采用结算价 18715，也未采用新浪 RU0/RU2705 的 18900。",
         "units": {
           "price": "元/吨",
           "volume": "手",
           "openInterest": "手"
-        }
+        },
+        "source": "盘后正式稿/交易所官方快讯/日报收盘",
+        "dailyWriterVerification": "收盘已由陆霆寰的大牛头在橡胶日看板更新群与日报核对一致（19010/16245/15440）。完整开高低、成交、持仓取自2026-11-30盘后正式技术指标稿（橡胶技术指标推送者转发）；本轮未再向微信日报撰写者索取开高低量仓交叉核对。未采用结算价18945，也未采用新浪RU0/RU2705的19085。"
       },
       "NR": {
-        "source": "盘后正式稿/交易所官方快讯/日报收盘",
         "contract": "NR2701",
         "continuous": "NR0",
-        "openInterest": 39280.0,
-        "settlement": 15960.0,
+        "openInterest": 36536.0,
+        "settlement": 16180.0,
         "volumeUnit": "手",
-        "dailyWriterVerification": "收盘与日报一致；微信日报撰写者表示尚未完整核对今日开高低、成交和持仓，未能交叉确认。",
         "units": {
           "price": "元/吨",
           "volume": "手",
           "openInterest": "手"
-        }
+        },
+        "source": "盘后正式稿/交易所官方快讯/日报收盘",
+        "dailyWriterVerification": "收盘已由陆霆寰的大牛头在橡胶日看板更新群与日报核对一致（19010/16245/15440）。完整开高低、成交、持仓取自2026-11-30盘后正式技术指标稿（橡胶技术指标推送者转发）；本轮未再向微信日报撰写者索取开高低量仓交叉核对。未采用结算价16180，也未采用新浪NR0/NR2702的16225。"
       },
       "BR": {
-        "source": "盘后正式稿/交易所官方快讯/日报收盘",
         "contract": "BR2701",
         "continuous": "BR0",
-        "openInterest": 56889.0,
-        "settlement": 15270.0,
+        "openInterest": 49521.0,
+        "settlement": 15360.0,
         "volumeUnit": "手",
-        "dailyWriterVerification": "收盘与日报一致；微信日报撰写者表示尚未完整核对今日开高低、成交和持仓，未能交叉确认。",
         "units": {
           "price": "元/吨",
           "volume": "手",
           "openInterest": "手"
-        }
+        },
+        "source": "盘后正式稿/交易所官方快讯/日报收盘",
+        "dailyWriterVerification": "收盘已由陆霆寰的大牛头在橡胶日看板更新群与日报核对一致（19010/16245/15440）。完整开高低、成交、持仓取自2026-11-30盘后正式技术指标稿（橡胶技术指标推送者转发）；本轮未再向微信日报撰写者索取开高低量仓交叉核对。未采用结算价15360。新浪BR0今日仍对应BR2701。"
       }
     }
   },
   "officialSupplementHistory": [
+    {
+      "date": "2026-11-27",
+      "session": "前夜盘 + 当日日盘完整日K；收盘价不使用结算价；不含今晚夜盘",
+      "method": "人工授权：按盘后正式技术指标稿中的已完成日K直接补入；同日覆盖幂等、滚动250条；未向新浪取数",
+      "inputSource": "盘后正式稿/交易所官方快讯/日报收盘",
+      "excelCloseCrossCheck": {
+        "RU": {
+          "officialDraftClose": 18830.0,
+          "klineClose": 18830.0,
+          "dailyReportWriterVerifiedClose": true,
+          "match": true
+        },
+        "NR": {
+          "officialDraftClose": 16055.0,
+          "klineClose": 16055.0,
+          "dailyReportWriterVerifiedClose": true,
+          "ohlcVolumeOiCrossCheckedByDailyWriter": false,
+          "match": true
+        },
+        "BR": {
+          "officialDraftClose": 15380.0,
+          "klineClose": 15380.0,
+          "dailyReportWriterVerifiedClose": true,
+          "ohlcVolumeOiCrossCheckedByDailyWriter": false,
+          "match": true
+        },
+        "excelFilesNotModified": true,
+        "excelFilesNotOpened": true
+      },
+      "sources": {
+        "RU": {
+          "source": "盘后正式稿/交易所官方快讯/日报收盘",
+          "contract": "RU2701",
+          "continuous": "RU0",
+          "openInterest": 74595.0,
+          "settlement": 18715.0,
+          "volumeUnit": "手",
+          "dailyWriterVerification": "微信日报撰写者已按 15:00 官方收盘字段核对，与盘后正式稿一致；未采用结算价 18715，也未采用新浪 RU0/RU2705 的 18900。",
+          "units": {
+            "price": "元/吨",
+            "volume": "手",
+            "openInterest": "手"
+          }
+        },
+        "NR": {
+          "source": "盘后正式稿/交易所官方快讯/日报收盘",
+          "contract": "NR2701",
+          "continuous": "NR0",
+          "openInterest": 39280.0,
+          "settlement": 15960.0,
+          "volumeUnit": "手",
+          "dailyWriterVerification": "收盘与日报一致；微信日报撰写者表示尚未完整核对今日开高低、成交和持仓，未能交叉确认。",
+          "units": {
+            "price": "元/吨",
+            "volume": "手",
+            "openInterest": "手"
+          }
+        },
+        "BR": {
+          "source": "盘后正式稿/交易所官方快讯/日报收盘",
+          "contract": "BR2701",
+          "continuous": "BR0",
+          "openInterest": 56889.0,
+          "settlement": 15270.0,
+          "volumeUnit": "手",
+          "dailyWriterVerification": "收盘与日报一致；微信日报撰写者表示尚未完整核对今日开高低、成交和持仓，未能交叉确认。",
+          "units": {
+            "price": "元/吨",
+            "volume": "手",
+            "openInterest": "手"
+          }
+        }
+      }
+    },
     {
       "date": "2026-11-26",
       "sources": {
@@ -228,15 +300,15 @@
   ],
   "window": {
     "dropped": {
-      "RU": "2025-11-17",
-      "NR": "2025-11-17",
-      "BR": "2025-11-17"
-    },
-    "replacedSameDay": {},
-    "oldest": {
       "RU": "2025-11-18",
       "NR": "2025-11-18",
       "BR": "2025-11-18"
+    },
+    "replacedSameDay": {},
+    "oldest": {
+      "RU": "2025-11-19",
+      "NR": "2025-11-19",
+      "BR": "2025-11-19"
     }
   }
 }
