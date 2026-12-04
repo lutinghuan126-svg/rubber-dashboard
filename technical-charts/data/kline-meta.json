@@ -1,49 +1,52 @@
 {
-  "source": "历史：新浪主力连续日K；2026-11-25、2026-11-26、2026-11-27、2026-11-30、2026-12-01、2026-12-02 与 2026-12-03：盘后正式稿/交易所官方快讯/日报收盘直接补入，不是新浪实抓",
+  "source": "历史：新浪主力连续日K；2026-11-25、2026-11-26、2026-11-27、2026-11-30、2026-12-01、2026-12-02、2026-12-03 与 2026-12-04：盘后正式稿/交易所官方快讯/日报收盘直接补入，不是新浪实抓",
   "contracts": {
     "RU": "RU0",
     "NR": "NR0",
     "BR": "BR0"
   },
   "timezone": "Asia/Shanghai",
-  "fetchStartedAt": "2026-12-03T15:24:44+08:00",
-  "fetchedAt": "2026-12-03T15:24:44+08:00",
-  "sha256": "0ff673bee39b47e00c822d5e6b60180532d38375b20157e506a5496ab9f79681",
+  "fetchStartedAt": "2026-12-04T15:28:16+08:00",
+  "fetchedAt": "2026-12-04T15:28:16+08:00",
+  "sha256": "318a9f784a409bbf2621d84443879904c441f7535c540ff1250378065e46f459",
   "latest": {
-    "RU": "2026-12-03",
-    "NR": "2026-12-03",
-    "BR": "2026-12-03"
+    "RU": "2026-12-04",
+    "NR": "2026-12-04",
+    "BR": "2026-12-04"
   },
   "counts": {
     "RU": 250,
     "NR": 250,
     "BR": 250
   },
-  "notice": "12月3日由盘后正式稿/交易所官方快讯/日报收盘直接补入完整日K（12月2日夜盘+12月3日日盘），不是新浪已更新；成交单位与历史一致为手，持仓/结算存元数据，不改变原OHLCV schema，不用结算价当收盘价，也不用新浪 RU0/RU2705 的 19485、NR0/NR2702 的 16605、BR0/BR2702 的 15575。连续合约今日仍跟踪 RU2701 / NR2701 / BR2701，不改为 RU2705、NR2702 或 BR2702。量价顶底与早期背离等原算法若仍排除当天，今日K不参与确认。",
+  "notice": "12月4日由交易所官方日交易快讯补入完整日K（12月3日夜盘+12月4日日盘），并与日报撰写者已确认的官方收盘交叉核对，不是新浪实抓；成交单位与历史一致为手，持仓/结算存元数据，不改变原OHLCV schema，不用结算价当收盘价，也不用新浪 RU0/RU2705 的 19220、NR0/NR2702 的 16370、BR0/BR2702 的 15365。连续合约今日仍跟踪 RU2701 / NR2701 / BR2701，不改为 RU2705、NR2702 或 BR2702。量价顶底与早期背离等原算法若仍排除当天，今日K不参与确认。",
   "sinaFetchedAt": "2026-11-25T16:25:23+08:00",
-  "manualUpdatedAt": "2026-12-03T15:24:44+08:00",
+  "manualUpdatedAt": "2026-12-04T15:28:16+08:00",
   "fetchedAtMeaning": "本次官方补K写入时间；不是新浪抓取时间",
   "officialSupplement": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "session": "前夜盘 + 当日日盘完整日K；收盘价不使用结算价；不含今晚夜盘",
-    "method": "人工授权：按盘后正式技术指标稿中的已完成日K直接补入；同日覆盖幂等、滚动250条；未向新浪取数",
-    "inputSource": "盘后正式稿/交易所官方快讯/日报收盘",
+    "method": "按交易所官方日交易快讯补入完整日K，并与日报撰写者已确认的官方收盘交叉核对；同日覆盖幂等、滚动250条；未向新浪取数",
+    "inputSource": "交易所官方日交易快讯/日报撰写者已确认的官方收盘",
     "excelCloseCrossCheck": {
       "RU": {
-        "officialDraftClose": 19405.0,
-        "klineClose": 19405.0,
+        "officialFlashClose": 19150.0,
+        "dailyWriterConfirmedClose": 19150.0,
+        "klineClose": 19150.0,
         "dailyReportGroupConfirmedClose": true,
         "match": true
       },
       "NR": {
-        "officialDraftClose": 16615.0,
-        "klineClose": 16615.0,
+        "officialFlashClose": 16385.0,
+        "dailyWriterConfirmedClose": 16385.0,
+        "klineClose": 16385.0,
         "dailyReportGroupConfirmedClose": true,
         "match": true
       },
       "BR": {
-        "officialDraftClose": 15825.0,
-        "klineClose": 15825.0,
+        "officialFlashClose": 15615.0,
+        "dailyWriterConfirmedClose": 15615.0,
+        "klineClose": 15615.0,
         "dailyReportGroupConfirmedClose": true,
         "match": true
       },
@@ -54,48 +57,129 @@
       "RU": {
         "contract": "RU2701",
         "continuous": "RU0",
-        "openInterest": 56301.0,
-        "settlement": 19505.0,
+        "openInterest": 49982.0,
+        "settlement": 19295.0,
         "volumeUnit": "手",
         "units": {
           "price": "元/吨",
           "volume": "手",
           "openInterest": "手"
         },
-        "source": "盘后正式稿/交易所官方快讯/日报收盘",
-        "dailyWriterVerification": "收盘已由2026-12-03盘后正式技术指标稿说明，并经橡胶日看板更新群通报同一组官方2701收盘（RU2701 19405、NR2701 16615、BR2701 15825）。完整开高低、成交、持仓取自该盘后正式稿（橡胶技术指标推送者转发；按上期所/上期能源官方快讯计算）。稿内交叉：唯爱RU2701/NR2701/BR2701开高低收与官方一致；九期网开高低、成交、持仓与官方一致。稿内写明未用本机Mac日报交叉，收盘以官方快讯为准。本轮未再向微信日报撰写者索取开高低量仓交叉核对。未采用结算价19505/16750/15930，也未采用新浪RU0/RU2705的19485、NR0/NR2702的16605、BR0/BR2702的15575。连续合约今日仍跟踪RU2701/NR2701/BR2701，不改为RU2705/NR2702/BR2702。"
+        "source": "交易所官方日交易快讯/日报撰写者已确认的官方收盘",
+        "officialUrl": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261204.dat",
+        "officialUpdatedAt": "2026-12-04 15:20:33 Asia/Shanghai",
+        "openInterestChg": -6319,
+        "dailyWriterVerification": "完整开高低收、成交、持仓取自上期所/上期能源2026-12-04官方日交易快讯：SHFE https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261204.dat（update_date 20261204 15:20:33），INE https://www.ine.cn/data/tradedata/future/dailydata/kx20261204.dat（update_date 20261204 15:20:16）。合约明确为RU2701/NR2701/BR2701，不是成交或持仓更大的RU2705/NR2702/BR2702。微信日报撰写者盘后工作稿已确认同一组官方收盘：RU2701 19150、NR2701 16385、BR2701 15615，并明确不要用结算价19295/16530/15705；其中RU完整开高低收、成交149771、持仓49982与官方快讯一致。本对话中2026-12-04盘后正式技术指标稿四段尚未送达；本轮未再向撰写者另索开高低量仓，也未向新浪取数、未运行refresh.sh。未采用结算价19295/16530/15705，也未采用新浪RU0/RU2705的19220、NR0/NR2702的16370、BR0/BR2702的15365。连续合约今日仍跟踪RU2701/NR2701/BR2701。另：2026-12-03官方快讯BR2701持仓为41456，与当时写入元数据的41455相差1手；按规则未改写12月3日已写入数据。今日持仓按官方快讯37273。"
       },
       "NR": {
         "contract": "NR2701",
         "continuous": "NR0",
-        "openInterest": 27686.0,
-        "settlement": 16750.0,
+        "openInterest": 24983.0,
+        "settlement": 16530.0,
         "volumeUnit": "手",
         "units": {
           "price": "元/吨",
           "volume": "手",
           "openInterest": "手"
         },
-        "source": "盘后正式稿/交易所官方快讯/日报收盘",
-        "dailyWriterVerification": "收盘已由2026-12-03盘后正式技术指标稿说明，并经橡胶日看板更新群通报同一组官方2701收盘（RU2701 19405、NR2701 16615、BR2701 15825）。完整开高低、成交、持仓取自该盘后正式稿（橡胶技术指标推送者转发；按上期所/上期能源官方快讯计算）。稿内交叉：唯爱RU2701/NR2701/BR2701开高低收与官方一致；九期网开高低、成交、持仓与官方一致。稿内写明未用本机Mac日报交叉，收盘以官方快讯为准。本轮未再向微信日报撰写者索取开高低量仓交叉核对。未采用结算价19505/16750/15930，也未采用新浪RU0/RU2705的19485、NR0/NR2702的16605、BR0/BR2702的15575。连续合约今日仍跟踪RU2701/NR2701/BR2701，不改为RU2705/NR2702/BR2702。"
+        "source": "交易所官方日交易快讯/日报撰写者已确认的官方收盘",
+        "officialUrl": "https://www.ine.cn/data/tradedata/future/dailydata/kx20261204.dat",
+        "officialUpdatedAt": "2026-12-04 15:20:16 Asia/Shanghai",
+        "openInterestChg": -2703,
+        "dailyWriterVerification": "完整开高低收、成交、持仓取自上期所/上期能源2026-12-04官方日交易快讯：SHFE https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261204.dat（update_date 20261204 15:20:33），INE https://www.ine.cn/data/tradedata/future/dailydata/kx20261204.dat（update_date 20261204 15:20:16）。合约明确为RU2701/NR2701/BR2701，不是成交或持仓更大的RU2705/NR2702/BR2702。微信日报撰写者盘后工作稿已确认同一组官方收盘：RU2701 19150、NR2701 16385、BR2701 15615，并明确不要用结算价19295/16530/15705；其中RU完整开高低收、成交149771、持仓49982与官方快讯一致。本对话中2026-12-04盘后正式技术指标稿四段尚未送达；本轮未再向撰写者另索开高低量仓，也未向新浪取数、未运行refresh.sh。未采用结算价19295/16530/15705，也未采用新浪RU0/RU2705的19220、NR0/NR2702的16370、BR0/BR2702的15365。连续合约今日仍跟踪RU2701/NR2701/BR2701。另：2026-12-03官方快讯BR2701持仓为41456，与当时写入元数据的41455相差1手；按规则未改写12月3日已写入数据。今日持仓按官方快讯37273。"
       },
       "BR": {
         "contract": "BR2701",
         "continuous": "BR0",
-        "openInterest": 41455.0,
-        "settlement": 15930.0,
+        "openInterest": 37273.0,
+        "settlement": 15705.0,
         "volumeUnit": "手",
         "units": {
           "price": "元/吨",
           "volume": "手",
           "openInterest": "手"
         },
-        "source": "盘后正式稿/交易所官方快讯/日报收盘",
-        "dailyWriterVerification": "收盘已由2026-12-03盘后正式技术指标稿说明，并经橡胶日看板更新群通报同一组官方2701收盘（RU2701 19405、NR2701 16615、BR2701 15825）。完整开高低、成交、持仓取自该盘后正式稿（橡胶技术指标推送者转发；按上期所/上期能源官方快讯计算）。稿内交叉：唯爱RU2701/NR2701/BR2701开高低收与官方一致；九期网开高低、成交、持仓与官方一致。稿内写明未用本机Mac日报交叉，收盘以官方快讯为准。本轮未再向微信日报撰写者索取开高低量仓交叉核对。未采用结算价19505/16750/15930，也未采用新浪RU0/RU2705的19485、NR0/NR2702的16605、BR0/BR2702的15575。连续合约今日仍跟踪RU2701/NR2701/BR2701，不改为RU2705/NR2702/BR2702。"
+        "source": "交易所官方日交易快讯/日报撰写者已确认的官方收盘",
+        "officialUrl": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261204.dat",
+        "officialUpdatedAt": "2026-12-04 15:20:33 Asia/Shanghai",
+        "openInterestChg": -4183,
+        "dailyWriterVerification": "完整开高低收、成交、持仓取自上期所/上期能源2026-12-04官方日交易快讯：SHFE https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261204.dat（update_date 20261204 15:20:33），INE https://www.ine.cn/data/tradedata/future/dailydata/kx20261204.dat（update_date 20261204 15:20:16）。合约明确为RU2701/NR2701/BR2701，不是成交或持仓更大的RU2705/NR2702/BR2702。微信日报撰写者盘后工作稿已确认同一组官方收盘：RU2701 19150、NR2701 16385、BR2701 15615，并明确不要用结算价19295/16530/15705；其中RU完整开高低收、成交149771、持仓49982与官方快讯一致。本对话中2026-12-04盘后正式技术指标稿四段尚未送达；本轮未再向撰写者另索开高低量仓，也未向新浪取数、未运行refresh.sh。未采用结算价19295/16530/15705，也未采用新浪RU0/RU2705的19220、NR0/NR2702的16370、BR0/BR2702的15365。连续合约今日仍跟踪RU2701/NR2701/BR2701。另：2026-12-03官方快讯BR2701持仓为41456，与当时写入元数据的41455相差1手；按规则未改写12月3日已写入数据。今日持仓按官方快讯37273。"
       }
     }
   },
   "officialSupplementHistory": [
+    {
+      "date": "2026-12-03",
+      "session": "前夜盘 + 当日日盘完整日K；收盘价不使用结算价；不含今晚夜盘",
+      "method": "人工授权：按盘后正式技术指标稿中的已完成日K直接补入；同日覆盖幂等、滚动250条；未向新浪取数",
+      "inputSource": "盘后正式稿/交易所官方快讯/日报收盘",
+      "excelCloseCrossCheck": {
+        "RU": {
+          "officialDraftClose": 19405.0,
+          "klineClose": 19405.0,
+          "dailyReportGroupConfirmedClose": true,
+          "match": true
+        },
+        "NR": {
+          "officialDraftClose": 16615.0,
+          "klineClose": 16615.0,
+          "dailyReportGroupConfirmedClose": true,
+          "match": true
+        },
+        "BR": {
+          "officialDraftClose": 15825.0,
+          "klineClose": 15825.0,
+          "dailyReportGroupConfirmedClose": true,
+          "match": true
+        },
+        "excelFilesNotModified": true,
+        "excelFilesNotOpened": true
+      },
+      "sources": {
+        "RU": {
+          "contract": "RU2701",
+          "continuous": "RU0",
+          "openInterest": 56301.0,
+          "settlement": 19505.0,
+          "volumeUnit": "手",
+          "units": {
+            "price": "元/吨",
+            "volume": "手",
+            "openInterest": "手"
+          },
+          "source": "盘后正式稿/交易所官方快讯/日报收盘",
+          "dailyWriterVerification": "收盘已由2026-12-03盘后正式技术指标稿说明，并经橡胶日看板更新群通报同一组官方2701收盘（RU2701 19405、NR2701 16615、BR2701 15825）。完整开高低、成交、持仓取自该盘后正式稿（橡胶技术指标推送者转发；按上期所/上期能源官方快讯计算）。稿内交叉：唯爱RU2701/NR2701/BR2701开高低收与官方一致；九期网开高低、成交、持仓与官方一致。稿内写明未用本机Mac日报交叉，收盘以官方快讯为准。本轮未再向微信日报撰写者索取开高低量仓交叉核对。未采用结算价19505/16750/15930，也未采用新浪RU0/RU2705的19485、NR0/NR2702的16605、BR0/BR2702的15575。连续合约今日仍跟踪RU2701/NR2701/BR2701，不改为RU2705/NR2702/BR2702。"
+        },
+        "NR": {
+          "contract": "NR2701",
+          "continuous": "NR0",
+          "openInterest": 27686.0,
+          "settlement": 16750.0,
+          "volumeUnit": "手",
+          "units": {
+            "price": "元/吨",
+            "volume": "手",
+            "openInterest": "手"
+          },
+          "source": "盘后正式稿/交易所官方快讯/日报收盘",
+          "dailyWriterVerification": "收盘已由2026-12-03盘后正式技术指标稿说明，并经橡胶日看板更新群通报同一组官方2701收盘（RU2701 19405、NR2701 16615、BR2701 15825）。完整开高低、成交、持仓取自该盘后正式稿（橡胶技术指标推送者转发；按上期所/上期能源官方快讯计算）。稿内交叉：唯爱RU2701/NR2701/BR2701开高低收与官方一致；九期网开高低、成交、持仓与官方一致。稿内写明未用本机Mac日报交叉，收盘以官方快讯为准。本轮未再向微信日报撰写者索取开高低量仓交叉核对。未采用结算价19505/16750/15930，也未采用新浪RU0/RU2705的19485、NR0/NR2702的16605、BR0/BR2702的15575。连续合约今日仍跟踪RU2701/NR2701/BR2701，不改为RU2705/NR2702/BR2702。"
+        },
+        "BR": {
+          "contract": "BR2701",
+          "continuous": "BR0",
+          "openInterest": 41455.0,
+          "settlement": 15930.0,
+          "volumeUnit": "手",
+          "units": {
+            "price": "元/吨",
+            "volume": "手",
+            "openInterest": "手"
+          },
+          "source": "盘后正式稿/交易所官方快讯/日报收盘",
+          "dailyWriterVerification": "收盘已由2026-12-03盘后正式技术指标稿说明，并经橡胶日看板更新群通报同一组官方2701收盘（RU2701 19405、NR2701 16615、BR2701 15825）。完整开高低、成交、持仓取自该盘后正式稿（橡胶技术指标推送者转发；按上期所/上期能源官方快讯计算）。稿内交叉：唯爱RU2701/NR2701/BR2701开高低收与官方一致；九期网开高低、成交、持仓与官方一致。稿内写明未用本机Mac日报交叉，收盘以官方快讯为准。本轮未再向微信日报撰写者索取开高低量仓交叉核对。未采用结算价19505/16750/15930，也未采用新浪RU0/RU2705的19485、NR0/NR2702的16605、BR0/BR2702的15575。连续合约今日仍跟踪RU2701/NR2701/BR2701，不改为RU2705/NR2702/BR2702。"
+        }
+      }
+    },
     {
       "date": "2026-12-02",
       "session": "前夜盘 + 当日日盘完整日K；收盘价不使用结算价；不含今晚夜盘",
@@ -524,15 +608,15 @@
   ],
   "window": {
     "dropped": {
-      "RU": "2025-11-21",
-      "NR": "2025-11-21",
-      "BR": "2025-11-21"
-    },
-    "replacedSameDay": {},
-    "oldest": {
       "RU": "2025-11-24",
       "NR": "2025-11-24",
       "BR": "2025-11-24"
+    },
+    "replacedSameDay": {},
+    "oldest": {
+      "RU": "2025-11-25",
+      "NR": "2025-11-25",
+      "BR": "2025-11-25"
     }
   }
 }
