@@ -1,50 +1,50 @@
 {
-  "source": "历史：新浪主力连续日K；2026-11-25、2026-11-26、2026-11-27、2026-11-30、2026-12-01、2026-12-02、2026-12-03：盘后正式稿/交易所官方快讯/日报收盘直接补入，不是新浪实抓；2026-12-04：2026-12-07早盘按主力换约口径重写已完成日K（RU2705 / NR2702 / BR2701），不含12月4日夜盘，不用结算价，未向新浪取数；2026-12-07：盘后技术指标主力正式稿 / 交易所官方快讯 CLOSEPRICE 补入完整日K（12月4日夜盘+12月7日日盘），不用结算价，未向新浪取数",
+  "source": "历史：新浪主力连续日K；2026-11-25、2026-11-26、2026-11-27、2026-11-30、2026-12-01、2026-12-02、2026-12-03：盘后正式稿/交易所官方快讯/日报收盘直接补入，不是新浪实抓；2026-12-04：2026-12-07早盘按主力换约口径重写已完成日K（RU2705 / NR2702 / BR2701），不含12月4日夜盘，不用结算价，未向新浪取数；2026-12-07：盘后技术指标主力正式稿 / 交易所官方快讯 CLOSEPRICE 补入完整日K（12月4日夜盘+12月7日日盘），不用结算价，未向新浪取数；2026-12-08：盘后技术指标主力正式稿 / 交易所官方快讯 CLOSEPRICE 补入完整日K（12月7日夜盘+12月8日日盘），不用结算价，未向新浪取数",
   "contracts": {
     "RU": "RU0",
     "NR": "NR0",
     "BR": "BR0"
   },
   "timezone": "Asia/Shanghai",
-  "fetchStartedAt": "2026-12-07T15:32:03+08:00",
-  "fetchedAt": "2026-12-07T15:32:03+08:00",
-  "sha256": "90dced5c580886ab1dca744f82d6359fedf295bff2d0174ac0f24c004a7aab94",
+  "fetchStartedAt": "2026-12-08T15:24:07+08:00",
+  "fetchedAt": "2026-12-08T15:24:07+08:00",
+  "sha256": "c5edd9149451e102b5455b1d3566c70c8aba8612eb3926561606b5051c32e225",
   "latest": {
-    "RU": "2026-12-07",
-    "NR": "2026-12-07",
-    "BR": "2026-12-07"
+    "RU": "2026-12-08",
+    "NR": "2026-12-08",
+    "BR": "2026-12-08"
   },
   "counts": {
     "RU": 250,
     "NR": 250,
     "BR": 250
   },
-  "notice": "12月7日已完成日K已按主力口径补入：RU2705 收 19945、NR2702 收 17045、BR2701 收 16205（尚未换月）。该日K为12月4日21:00–23:00夜盘+12月7日日盘，收盘价用交易所官方快讯 CLOSEPRICE，不用结算价 19580/16700/15800，也不含今晚夜盘。12月4日日K仍为今早按主力口径重写的已完成日K（RU2705 19220、NR2702 16370、BR2701 15615），不含12月4日夜盘。12月3日及更早的已完成日K仍为当时主力（RU2701/NR2701/BR2701），不做复权。数据来自盘后技术指标主力正式稿，并与上期所、上期能源12月7日官方快讯（update_date 15:04:05 / 15:04:01）交叉一致；未向新浪取数，未运行 refresh.sh。不把新浪 RU0/NR0/BR0 当作连续序列。量价顶底与早期背离等原算法若仍排除当天，今日K不参与确认。",
+  "notice": "12月8日已完成日K已按主力口径补入：RU2705 收 20050、NR2702 收 17165、BR2701 收 16440（尚未换月）。该日K为12月7日21:00–23:00夜盘+12月8日日盘，收盘价用交易所官方快讯 CLOSEPRICE，不用结算价 20015/17155/16285，也不含今晚夜盘。12月7日日K仍为盘后按主力口径补入的已完成日K（RU2705 19945、NR2702 17045、BR2701 16205）。12月4日日K为按主力口径重写的已完成日K（RU2705 19220、NR2702 16370、BR2701 15615），不含12月4日夜盘。12月3日及更早的已完成日K仍为当时主力（RU2701/NR2701/BR2701），不做复权。数据来自盘后技术指标主力正式稿，并与上期所、上期能源12月8日官方快讯（update_date 15:04:01 / 15:04:02）交叉一致；未向新浪取数，未运行 refresh.sh。不把新浪 RU0/NR0/BR0 当作连续序列。量价顶底与早期背离等原算法若仍排除当天，今日K不参与确认。",
   "sinaFetchedAt": "2026-11-25T16:25:23+08:00",
-  "manualUpdatedAt": "2026-12-07T15:32:03+08:00",
+  "manualUpdatedAt": "2026-12-08T15:24:07+08:00",
   "fetchedAtMeaning": "本次官方补K写入时间；不是新浪抓取时间",
   "officialSupplement": {
-    "date": "2026-12-07",
-    "session": "12月4日21:00–23:00夜盘 + 12月7日日盘完整日K；收盘价不使用结算价；不含今晚夜盘",
+    "date": "2026-12-08",
+    "session": "12月7日21:00–23:00夜盘 + 12月8日日盘完整日K；收盘价不使用结算价；不含今晚夜盘",
     "method": "按盘后技术指标主力正式稿补入，并与交易所官方日交易快讯 CLOSEPRICE 交叉核对；同日覆盖幂等、滚动250条；未向新浪取数",
     "inputSource": "盘后技术指标主力正式稿 / 交易所官方日交易快讯 CLOSEPRICE",
     "excelCloseCrossCheck": {
       "RU": {
-        "officialFlashClose": 19945.0,
-        "indicatorFormalClose": 19945.0,
-        "klineClose": 19945.0,
+        "officialFlashClose": 20050.0,
+        "indicatorFormalClose": 20050.0,
+        "klineClose": 20050.0,
         "match": true
       },
       "NR": {
-        "officialFlashClose": 17045.0,
-        "indicatorFormalClose": 17045.0,
-        "klineClose": 17045.0,
+        "officialFlashClose": 17165.0,
+        "indicatorFormalClose": 17165.0,
+        "klineClose": 17165.0,
         "match": true
       },
       "BR": {
-        "officialFlashClose": 16205.0,
-        "indicatorFormalClose": 16205.0,
-        "klineClose": 16205.0,
+        "officialFlashClose": 16440.0,
+        "indicatorFormalClose": 16440.0,
+        "klineClose": 16440.0,
         "match": true
       },
       "excelFilesNotModified": true,
@@ -55,8 +55,8 @@
       "RU": {
         "contract": "RU2705",
         "continuous": "RU0",
-        "openInterest": 158889.0,
-        "settlement": 19580.0,
+        "openInterest": 167896.0,
+        "settlement": 20015.0,
         "volumeUnit": "手",
         "units": {
           "price": "元/吨",
@@ -64,17 +64,17 @@
           "openInterest": "手"
         },
         "source": "盘后技术指标主力正式稿 / 交易所官方日交易快讯 CLOSEPRICE",
-        "officialUrl": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261207.dat",
-        "officialUpdatedAt": "2026-12-07 15:04:05 Asia/Shanghai",
-        "reportSha256": "61c20d28491237730fd1ee8279c0912ad4eba8c79e5e8b439f9352cffb3ad29d",
-        "openInterestChg": 29948,
-        "dailyWriterVerification": "完整开高低收、成交、持仓取自上期所/上期能源2026-12-07官方日交易快讯：SHFE https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261207.dat（update_date 20261207 15:04:05），INE https://www.ine.cn/data/tradedata/future/dailydata/kx20261207.dat（update_date 20261207 15:04:01）。合约按主力口径：RU2705 / NR2702 / BR2701（BR尚未换月，今日成交 128404 仍高于 BR2702 的 75872）。收盘用 CLOSEPRICE 19945 / 17045 / 16205，不用结算价 19580 / 16700 / 15800。已完成日K含 12 月 4 日 21:00–23:00 夜盘与 12 月 7 日日盘，不含尚未开始的今日夜盘。与盘后技术指标主力正式稿开高低收、成交、持仓一致。未向新浪取数、未运行 refresh.sh；不把新浪 RU0/NR0/BR0 当作连续序列（BR0 已跟踪尚未换月的非主力 BR2702）。"
+        "officialUrl": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261208.dat",
+        "officialUpdatedAt": "2026-12-08 15:04:01 Asia/Shanghai",
+        "reportSha256": "ba046c607d641d3e7d5f8635e9b18883c52308484d846c8af732c08e85f7e7ea",
+        "openInterestChg": 9007,
+        "dailyWriterVerification": "完整开高低收、成交、持仓取自上期所/上期能源2026-12-08官方日交易快讯：SHFE https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261208.dat（update_date 20261208 15:04:01），INE https://www.ine.cn/data/tradedata/future/dailydata/kx20261208.dat（update_date 20261208 15:04:02）。合约按主力口径：RU2705 / NR2702 / BR2701（BR尚未换月）。收盘用 CLOSEPRICE 20050 / 17165 / 16440，不用结算价 20015 / 17155 / 16285。已完成日K含 12 月 7 日 21:00–23:00 夜盘与 12 月 8 日日盘，不含尚未开始的今日夜盘。与盘后技术指标主力正式稿开高低收、成交、持仓一致。未向新浪取数、未运行 refresh.sh；不把新浪 RU0/NR0/BR0 当作连续序列（BR0 已跟踪尚未换月的非主力 BR2702）。"
       },
       "NR": {
         "contract": "NR2702",
         "continuous": "NR0",
-        "openInterest": 84322.0,
-        "settlement": 16700.0,
+        "openInterest": 88121.0,
+        "settlement": 17155.0,
         "volumeUnit": "手",
         "units": {
           "price": "元/吨",
@@ -82,17 +82,17 @@
           "openInterest": "手"
         },
         "source": "盘后技术指标主力正式稿 / 交易所官方日交易快讯 CLOSEPRICE",
-        "officialUrl": "https://www.ine.cn/data/tradedata/future/dailydata/kx20261207.dat",
-        "officialUpdatedAt": "2026-12-07 15:04:01 Asia/Shanghai",
-        "reportSha256": "1755f410277a12dc2b30e7ec013f3b9b7bb34ba54f49756a7bab7c5e08d4abf0",
-        "openInterestChg": 15235,
-        "dailyWriterVerification": "完整开高低收、成交、持仓取自上期所/上期能源2026-12-07官方日交易快讯：SHFE https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261207.dat（update_date 20261207 15:04:05），INE https://www.ine.cn/data/tradedata/future/dailydata/kx20261207.dat（update_date 20261207 15:04:01）。合约按主力口径：RU2705 / NR2702 / BR2701（BR尚未换月，今日成交 128404 仍高于 BR2702 的 75872）。收盘用 CLOSEPRICE 19945 / 17045 / 16205，不用结算价 19580 / 16700 / 15800。已完成日K含 12 月 4 日 21:00–23:00 夜盘与 12 月 7 日日盘，不含尚未开始的今日夜盘。与盘后技术指标主力正式稿开高低收、成交、持仓一致。未向新浪取数、未运行 refresh.sh；不把新浪 RU0/NR0/BR0 当作连续序列（BR0 已跟踪尚未换月的非主力 BR2702）。"
+        "officialUrl": "https://www.ine.cn/data/tradedata/future/dailydata/kx20261208.dat",
+        "officialUpdatedAt": "2026-12-08 15:04:02 Asia/Shanghai",
+        "reportSha256": "b129de47a58c42227928c2c7e7fb34d716e17330cc2801113f58cc93b59222e9",
+        "openInterestChg": 3799,
+        "dailyWriterVerification": "完整开高低收、成交、持仓取自上期所/上期能源2026-12-08官方日交易快讯：SHFE https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261208.dat（update_date 20261208 15:04:01），INE https://www.ine.cn/data/tradedata/future/dailydata/kx20261208.dat（update_date 20261208 15:04:02）。合约按主力口径：RU2705 / NR2702 / BR2701（BR尚未换月）。收盘用 CLOSEPRICE 20050 / 17165 / 16440，不用结算价 20015 / 17155 / 16285。已完成日K含 12 月 7 日 21:00–23:00 夜盘与 12 月 8 日日盘，不含尚未开始的今日夜盘。与盘后技术指标主力正式稿开高低收、成交、持仓一致。未向新浪取数、未运行 refresh.sh；不把新浪 RU0/NR0/BR0 当作连续序列（BR0 已跟踪尚未换月的非主力 BR2702）。"
       },
       "BR": {
         "contract": "BR2701",
         "continuous": "BR0",
-        "openInterest": 42373.0,
-        "settlement": 15800.0,
+        "openInterest": 44546.0,
+        "settlement": 16285.0,
         "volumeUnit": "手",
         "units": {
           "price": "元/吨",
@@ -100,15 +100,100 @@
           "openInterest": "手"
         },
         "source": "盘后技术指标主力正式稿 / 交易所官方日交易快讯 CLOSEPRICE",
-        "officialUrl": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261207.dat",
-        "officialUpdatedAt": "2026-12-07 15:04:05 Asia/Shanghai",
-        "reportSha256": "61c20d28491237730fd1ee8279c0912ad4eba8c79e5e8b439f9352cffb3ad29d",
-        "openInterestChg": 5100,
-        "dailyWriterVerification": "完整开高低收、成交、持仓取自上期所/上期能源2026-12-07官方日交易快讯：SHFE https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261207.dat（update_date 20261207 15:04:05），INE https://www.ine.cn/data/tradedata/future/dailydata/kx20261207.dat（update_date 20261207 15:04:01）。合约按主力口径：RU2705 / NR2702 / BR2701（BR尚未换月，今日成交 128404 仍高于 BR2702 的 75872）。收盘用 CLOSEPRICE 19945 / 17045 / 16205，不用结算价 19580 / 16700 / 15800。已完成日K含 12 月 4 日 21:00–23:00 夜盘与 12 月 7 日日盘，不含尚未开始的今日夜盘。与盘后技术指标主力正式稿开高低收、成交、持仓一致。未向新浪取数、未运行 refresh.sh；不把新浪 RU0/NR0/BR0 当作连续序列（BR0 已跟踪尚未换月的非主力 BR2702）。"
+        "officialUrl": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261208.dat",
+        "officialUpdatedAt": "2026-12-08 15:04:01 Asia/Shanghai",
+        "reportSha256": "47f8179694d01d7438d28830202a83de783bfef3a1e3d1559381127233368928",
+        "openInterestChg": 2173,
+        "dailyWriterVerification": "完整开高低收、成交、持仓取自上期所/上期能源2026-12-08官方日交易快讯：SHFE https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261208.dat（update_date 20261208 15:04:01），INE https://www.ine.cn/data/tradedata/future/dailydata/kx20261208.dat（update_date 20261208 15:04:02）。合约按主力口径：RU2705 / NR2702 / BR2701（BR尚未换月）。收盘用 CLOSEPRICE 20050 / 17165 / 16440，不用结算价 20015 / 17155 / 16285。已完成日K含 12 月 7 日 21:00–23:00 夜盘与 12 月 8 日日盘，不含尚未开始的今日夜盘。与盘后技术指标主力正式稿开高低收、成交、持仓一致。未向新浪取数、未运行 refresh.sh；不把新浪 RU0/NR0/BR0 当作连续序列（BR0 已跟踪尚未换月的非主力 BR2702）。"
       }
     }
   },
   "officialSupplementHistory": [
+    {
+      "date": "2026-12-07",
+      "session": "12月4日21:00–23:00夜盘 + 12月7日日盘完整日K；收盘价不使用结算价；不含今晚夜盘",
+      "method": "按盘后技术指标主力正式稿补入，并与交易所官方日交易快讯 CLOSEPRICE 交叉核对；同日覆盖幂等、滚动250条；未向新浪取数",
+      "inputSource": "盘后技术指标主力正式稿 / 交易所官方日交易快讯 CLOSEPRICE",
+      "excelCloseCrossCheck": {
+        "RU": {
+          "officialFlashClose": 19945.0,
+          "indicatorFormalClose": 19945.0,
+          "klineClose": 19945.0,
+          "match": true
+        },
+        "NR": {
+          "officialFlashClose": 17045.0,
+          "indicatorFormalClose": 17045.0,
+          "klineClose": 17045.0,
+          "match": true
+        },
+        "BR": {
+          "officialFlashClose": 16205.0,
+          "indicatorFormalClose": 16205.0,
+          "klineClose": 16205.0,
+          "match": true
+        },
+        "excelFilesNotModified": true,
+        "excelFilesNotOpened": true,
+        "note": "收盘按盘后技术指标主力正式稿，并与官方快讯 CLOSEPRICE 交叉一致；不用结算价。"
+      },
+      "sources": {
+        "RU": {
+          "contract": "RU2705",
+          "continuous": "RU0",
+          "openInterest": 158889.0,
+          "settlement": 19580.0,
+          "volumeUnit": "手",
+          "units": {
+            "price": "元/吨",
+            "volume": "手",
+            "openInterest": "手"
+          },
+          "source": "盘后技术指标主力正式稿 / 交易所官方日交易快讯 CLOSEPRICE",
+          "officialUrl": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261207.dat",
+          "officialUpdatedAt": "2026-12-07 15:04:05 Asia/Shanghai",
+          "reportSha256": "61c20d28491237730fd1ee8279c0912ad4eba8c79e5e8b439f9352cffb3ad29d",
+          "openInterestChg": 29948,
+          "dailyWriterVerification": "完整开高低收、成交、持仓取自上期所/上期能源2026-12-07官方日交易快讯：SHFE https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261207.dat（update_date 20261207 15:04:05），INE https://www.ine.cn/data/tradedata/future/dailydata/kx20261207.dat（update_date 20261207 15:04:01）。合约按主力口径：RU2705 / NR2702 / BR2701（BR尚未换月，今日成交 128404 仍高于 BR2702 的 75872）。收盘用 CLOSEPRICE 19945 / 17045 / 16205，不用结算价 19580 / 16700 / 15800。已完成日K含 12 月 4 日 21:00–23:00 夜盘与 12 月 7 日日盘，不含尚未开始的今日夜盘。与盘后技术指标主力正式稿开高低收、成交、持仓一致。未向新浪取数、未运行 refresh.sh；不把新浪 RU0/NR0/BR0 当作连续序列（BR0 已跟踪尚未换月的非主力 BR2702）。"
+        },
+        "NR": {
+          "contract": "NR2702",
+          "continuous": "NR0",
+          "openInterest": 84322.0,
+          "settlement": 16700.0,
+          "volumeUnit": "手",
+          "units": {
+            "price": "元/吨",
+            "volume": "手",
+            "openInterest": "手"
+          },
+          "source": "盘后技术指标主力正式稿 / 交易所官方日交易快讯 CLOSEPRICE",
+          "officialUrl": "https://www.ine.cn/data/tradedata/future/dailydata/kx20261207.dat",
+          "officialUpdatedAt": "2026-12-07 15:04:01 Asia/Shanghai",
+          "reportSha256": "1755f410277a12dc2b30e7ec013f3b9b7bb34ba54f49756a7bab7c5e08d4abf0",
+          "openInterestChg": 15235,
+          "dailyWriterVerification": "完整开高低收、成交、持仓取自上期所/上期能源2026-12-07官方日交易快讯：SHFE https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261207.dat（update_date 20261207 15:04:05），INE https://www.ine.cn/data/tradedata/future/dailydata/kx20261207.dat（update_date 20261207 15:04:01）。合约按主力口径：RU2705 / NR2702 / BR2701（BR尚未换月，今日成交 128404 仍高于 BR2702 的 75872）。收盘用 CLOSEPRICE 19945 / 17045 / 16205，不用结算价 19580 / 16700 / 15800。已完成日K含 12 月 4 日 21:00–23:00 夜盘与 12 月 7 日日盘，不含尚未开始的今日夜盘。与盘后技术指标主力正式稿开高低收、成交、持仓一致。未向新浪取数、未运行 refresh.sh；不把新浪 RU0/NR0/BR0 当作连续序列（BR0 已跟踪尚未换月的非主力 BR2702）。"
+        },
+        "BR": {
+          "contract": "BR2701",
+          "continuous": "BR0",
+          "openInterest": 42373.0,
+          "settlement": 15800.0,
+          "volumeUnit": "手",
+          "units": {
+            "price": "元/吨",
+            "volume": "手",
+            "openInterest": "手"
+          },
+          "source": "盘后技术指标主力正式稿 / 交易所官方日交易快讯 CLOSEPRICE",
+          "officialUrl": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261207.dat",
+          "officialUpdatedAt": "2026-12-07 15:04:05 Asia/Shanghai",
+          "reportSha256": "61c20d28491237730fd1ee8279c0912ad4eba8c79e5e8b439f9352cffb3ad29d",
+          "openInterestChg": 5100,
+          "dailyWriterVerification": "完整开高低收、成交、持仓取自上期所/上期能源2026-12-07官方日交易快讯：SHFE https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261207.dat（update_date 20261207 15:04:05），INE https://www.ine.cn/data/tradedata/future/dailydata/kx20261207.dat（update_date 20261207 15:04:01）。合约按主力口径：RU2705 / NR2702 / BR2701（BR尚未换月，今日成交 128404 仍高于 BR2702 的 75872）。收盘用 CLOSEPRICE 19945 / 17045 / 16205，不用结算价 19580 / 16700 / 15800。已完成日K含 12 月 4 日 21:00–23:00 夜盘与 12 月 7 日日盘，不含尚未开始的今日夜盘。与盘后技术指标主力正式稿开高低收、成交、持仓一致。未向新浪取数、未运行 refresh.sh；不把新浪 RU0/NR0/BR0 当作连续序列（BR0 已跟踪尚未换月的非主力 BR2702）。"
+        }
+      }
+    },
     {
       "date": "2026-12-04",
       "session": "前夜盘 + 当日日盘完整日K；收盘价不使用结算价；不含12月4日夜盘",
@@ -773,15 +858,15 @@
   ],
   "window": {
     "dropped": {
-      "RU": "2025-11-25",
-      "NR": "2025-11-25",
-      "BR": "2025-11-25"
-    },
-    "replacedSameDay": {},
-    "oldest": {
       "RU": "2025-11-26",
       "NR": "2025-11-26",
       "BR": "2025-11-26"
+    },
+    "replacedSameDay": {},
+    "oldest": {
+      "RU": "2025-11-27",
+      "NR": "2025-11-27",
+      "BR": "2025-11-27"
     }
   }
 }
