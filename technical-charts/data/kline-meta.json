@@ -1,114 +1,407 @@
 {
-  "source": "历史：新浪主力连续日K；2026-11-25、2026-11-26、2026-11-27、2026-11-30、2026-12-01、2026-12-02、2026-12-03：盘后正式稿/交易所官方快讯/日报收盘直接补入，不是新浪实抓；2026-12-04：2026-12-07早盘按主力换约口径重写已完成日K（RU2705 / NR2702 / BR2701），不含12月4日夜盘，不用结算价，未向新浪取数；2026-12-07：盘后技术指标主力正式稿 / 交易所官方快讯 CLOSEPRICE 补入完整日K（12月4日夜盘+12月7日日盘），不用结算价，未向新浪取数；2026-12-08：盘后技术指标主力正式稿 / 交易所官方快讯 CLOSEPRICE 补入完整日K（12月7日夜盘+12月8日日盘），不用结算价，未向新浪取数",
+  "source": "历史：新浪主力连续日K；2026-11-25、2026-11-26、2026-11-27、2026-11-30、2026-12-01、2026-12-02、2026-12-03：盘后正式稿/交易所官方快讯/日报收盘直接补入，不是新浪实抓；2026-12-04：2026-12-07早盘按主力换约口径重写已完成日K（RU2705 / NR2702 / BR2701），不含12月4日夜盘，不用结算价，未向新浪取数；2026-12-07：盘后技术指标主力正式稿 / 交易所官方快讯 CLOSEPRICE 补入完整日K（12月4日夜盘+12月7日日盘），不用结算价，未向新浪取数；2026-12-08：盘后技术指标主力正式稿 / 交易所官方快讯 CLOSEPRICE 补入完整日K（12月7日夜盘+12月8日日盘），不用结算价，未向新浪取数；2026-12-09至2026-12-17：2026-12-18周五上午按周补入，来源为微信日报撰写者已有留档（非本次新浪实抓）：RU2705 12月9日至16日来自已保存的 RU2705/RU0 日K，12月17日来自当日收盘行情；NR2702、BR2701 12月9日至15日来自12月16日已保存的对应合约日K，12月16日和12月17日来自当日收盘行情；主力 RU2705 / NR2702 / BR2701，不用结算价，未向新浪取数",
   "contracts": {
     "RU": "RU0",
     "NR": "NR0",
     "BR": "BR0"
   },
   "timezone": "Asia/Shanghai",
-  "fetchStartedAt": "2026-12-08T15:24:07+08:00",
-  "fetchedAt": "2026-12-08T15:24:07+08:00",
-  "sha256": "c5edd9149451e102b5455b1d3566c70c8aba8612eb3926561606b5051c32e225",
+  "fetchStartedAt": "2026-12-18T08:18:53+08:00",
+  "fetchedAt": "2026-12-18T08:18:53+08:00",
+  "sha256": "2e8d5d20dc19c3383e9c3090d7d0703f12ccd1e597ebc60d04f8099d56832eb9",
   "latest": {
-    "RU": "2026-12-08",
-    "NR": "2026-12-08",
-    "BR": "2026-12-08"
+    "RU": "2026-12-17",
+    "NR": "2026-12-17",
+    "BR": "2026-12-17"
   },
   "counts": {
     "RU": 250,
     "NR": 250,
     "BR": 250
   },
-  "notice": "12月8日已完成日K已按主力口径补入：RU2705 收 20050、NR2702 收 17165、BR2701 收 16440（尚未换月）。该日K为12月7日21:00–23:00夜盘+12月8日日盘，收盘价用交易所官方快讯 CLOSEPRICE，不用结算价 20015/17155/16285，也不含今晚夜盘。12月7日日K仍为盘后按主力口径补入的已完成日K（RU2705 19945、NR2702 17045、BR2701 16205）。12月4日日K为按主力口径重写的已完成日K（RU2705 19220、NR2702 16370、BR2701 15615），不含12月4日夜盘。12月3日及更早的已完成日K仍为当时主力（RU2701/NR2701/BR2701），不做复权。数据来自盘后技术指标主力正式稿，并与上期所、上期能源12月8日官方快讯（update_date 15:04:01 / 15:04:02）交叉一致；未向新浪取数，未运行 refresh.sh。不把新浪 RU0/NR0/BR0 当作连续序列。量价顶底与早期背离等原算法若仍排除当天，今日K不参与确认。",
+  "notice": "12月18日（周五）上午已按周补入12月9日至17日七个交易日已完成日K（主力 RU2705 / NR2702 / BR2701），来源为微信日报撰写者已有留档（非本次新浪实抓）：RU2705 12月9日至16日来自已保存的 RU2705/RU0 日K，12月17日来自当日收盘行情；NR2702、BR2701 12月9日至15日来自12月16日已保存的对应合约日K，12月16日和12月17日来自当日收盘行情。收盘与日报收盘一致，不用结算价。12月8日及更早已完成日K未改。持仓未提供，日K不含持仓字段。未向新浪取数，未运行 refresh.sh。不把新浪 RU0/NR0/BR0 当作连续序列。",
   "sinaFetchedAt": "2026-11-25T16:25:23+08:00",
-  "manualUpdatedAt": "2026-12-08T15:24:07+08:00",
-  "fetchedAtMeaning": "本次官方补K写入时间；不是新浪抓取时间",
+  "manualUpdatedAt": "2026-12-18T08:18:53+08:00",
+  "fetchedAtMeaning": "本次周五按周补K写入时间；不是新浪抓取时间",
   "officialSupplement": {
-    "date": "2026-12-08",
-    "session": "12月7日21:00–23:00夜盘 + 12月8日日盘完整日K；收盘价不使用结算价；不含今晚夜盘",
-    "method": "按盘后技术指标主力正式稿补入，并与交易所官方日交易快讯 CLOSEPRICE 交叉核对；同日覆盖幂等、滚动250条；未向新浪取数",
-    "inputSource": "盘后技术指标主力正式稿 / 交易所官方日交易快讯 CLOSEPRICE",
-    "excelCloseCrossCheck": {
+    "date": "2026-12-17",
+    "dates": [
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17"
+    ],
+    "session": "2026-12-18（周五）上午按周更新：补入 12月9日、10日、11日、14日、15日、16日、17日 七个交易日已完成日K；收盘不用结算价",
+    "method": "按微信日报撰写者已有留档追加已完成日K；滚动保留最近250个交易日；未向新浪取数，未运行 refresh.sh",
+    "inputSource": "微信日报撰写者已有留档（非本次新浪实抓）：RU2705 12月9日至16日来自已保存的 RU2705/RU0 日K，12月17日来自当日收盘行情；NR2702、BR2701 12月9日至15日来自12月16日已保存的对应合约日K，12月16日和12月17日来自当日收盘行情",
+    "dailyCloseCrossCheck": {
       "RU": {
-        "officialFlashClose": 20050.0,
-        "indicatorFormalClose": 20050.0,
-        "klineClose": 20050.0,
+        "dailyReportClose": [
+          19830,
+          20220,
+          19990,
+          19995,
+          20225,
+          20175,
+          20225
+        ],
+        "klineClose": [
+          19830.0,
+          20220.0,
+          19990.0,
+          19995.0,
+          20225.0,
+          20175.0,
+          20225.0
+        ],
         "match": true
       },
       "NR": {
-        "officialFlashClose": 17165.0,
-        "indicatorFormalClose": 17165.0,
-        "klineClose": 17165.0,
+        "dailyReportClose": [
+          16975,
+          17390,
+          17225,
+          17170,
+          17365,
+          17305,
+          17345
+        ],
+        "klineClose": [
+          16975.0,
+          17390.0,
+          17225.0,
+          17170.0,
+          17365.0,
+          17305.0,
+          17345.0
+        ],
         "match": true
       },
       "BR": {
-        "officialFlashClose": 16440.0,
-        "indicatorFormalClose": 16440.0,
-        "klineClose": 16440.0,
+        "dailyReportClose": [
+          16360,
+          16910,
+          16575,
+          16365,
+          16430,
+          16585,
+          17050
+        ],
+        "klineClose": [
+          16360.0,
+          16910.0,
+          16575.0,
+          16365.0,
+          16430.0,
+          16585.0,
+          17050.0
+        ],
         "match": true
       },
-      "excelFilesNotModified": true,
-      "excelFilesNotOpened": true,
-      "note": "收盘按盘后技术指标主力正式稿，并与官方快讯 CLOSEPRICE 交叉一致；不用结算价。"
+      "note": "收盘与日报收盘逐日一致；另与本机 RU/NR/BR.xlsx 收盘列、12月14–17日日报评述开高低收成交量一致。"
+    },
+    "bars": {
+      "RU": [
+        {
+          "date": "2026-12-09",
+          "open": 20040.0,
+          "high": 20240.0,
+          "low": 19815.0,
+          "close": 19830.0,
+          "volume": 329653.0
+        },
+        {
+          "date": "2026-12-10",
+          "open": 19850.0,
+          "high": 20310.0,
+          "low": 19815.0,
+          "close": 20220.0,
+          "volume": 449605.0
+        },
+        {
+          "date": "2026-12-11",
+          "open": 20275.0,
+          "high": 20380.0,
+          "low": 19960.0,
+          "close": 19990.0,
+          "volume": 326162.0
+        },
+        {
+          "date": "2026-12-14",
+          "open": 19990.0,
+          "high": 20205.0,
+          "low": 19880.0,
+          "close": 19995.0,
+          "volume": 394711.0
+        },
+        {
+          "date": "2026-12-15",
+          "open": 19995.0,
+          "high": 20380.0,
+          "low": 19905.0,
+          "close": 20225.0,
+          "volume": 474440.0
+        },
+        {
+          "date": "2026-12-16",
+          "open": 20265.0,
+          "high": 20325.0,
+          "low": 19905.0,
+          "close": 20175.0,
+          "volume": 471390.0
+        },
+        {
+          "date": "2026-12-17",
+          "open": 20175.0,
+          "high": 20520.0,
+          "low": 20075.0,
+          "close": 20225.0,
+          "volume": 506512.0
+        }
+      ],
+      "NR": [
+        {
+          "date": "2026-12-09",
+          "open": 17160.0,
+          "high": 17295.0,
+          "low": 16965.0,
+          "close": 16975.0,
+          "volume": 87868.0
+        },
+        {
+          "date": "2026-12-10",
+          "open": 16970.0,
+          "high": 17535.0,
+          "low": 16970.0,
+          "close": 17390.0,
+          "volume": 148342.0
+        },
+        {
+          "date": "2026-12-11",
+          "open": 17390.0,
+          "high": 17545.0,
+          "low": 17160.0,
+          "close": 17225.0,
+          "volume": 115532.0
+        },
+        {
+          "date": "2026-12-14",
+          "open": 17170.0,
+          "high": 17380.0,
+          "low": 17050.0,
+          "close": 17170.0,
+          "volume": 134980.0
+        },
+        {
+          "date": "2026-12-15",
+          "open": 17150.0,
+          "high": 17540.0,
+          "low": 16990.0,
+          "close": 17365.0,
+          "volume": 155162.0
+        },
+        {
+          "date": "2026-12-16",
+          "open": 17370.0,
+          "high": 17470.0,
+          "low": 16985.0,
+          "close": 17305.0,
+          "volume": 141755.0
+        },
+        {
+          "date": "2026-12-17",
+          "open": 17300.0,
+          "high": 17675.0,
+          "low": 17155.0,
+          "close": 17345.0,
+          "volume": 169289.0
+        }
+      ],
+      "BR": [
+        {
+          "date": "2026-12-09",
+          "open": 16510.0,
+          "high": 16685.0,
+          "low": 16330.0,
+          "close": 16360.0,
+          "volume": 129741.0
+        },
+        {
+          "date": "2026-12-10",
+          "open": 16450.0,
+          "high": 16980.0,
+          "low": 16280.0,
+          "close": 16910.0,
+          "volume": 144386.0
+        },
+        {
+          "date": "2026-12-11",
+          "open": 16930.0,
+          "high": 17235.0,
+          "low": 16555.0,
+          "close": 16575.0,
+          "volume": 166080.0
+        },
+        {
+          "date": "2026-12-14",
+          "open": 16470.0,
+          "high": 16540.0,
+          "low": 16125.0,
+          "close": 16365.0,
+          "volume": 119880.0
+        },
+        {
+          "date": "2026-12-15",
+          "open": 16330.0,
+          "high": 16550.0,
+          "low": 16160.0,
+          "close": 16430.0,
+          "volume": 72733.0
+        },
+        {
+          "date": "2026-12-16",
+          "open": 16350.0,
+          "high": 16635.0,
+          "low": 16060.0,
+          "close": 16585.0,
+          "volume": 53433.0
+        },
+        {
+          "date": "2026-12-17",
+          "open": 16700.0,
+          "high": 17095.0,
+          "low": 16620.0,
+          "close": 17050.0,
+          "volume": 49677.0
+        }
+      ]
     },
     "sources": {
       "RU": {
         "contract": "RU2705",
-        "continuous": "RU0",
-        "openInterest": 167896.0,
-        "settlement": 20015.0,
         "volumeUnit": "手",
         "units": {
           "price": "元/吨",
-          "volume": "手",
-          "openInterest": "手"
+          "volume": "手"
         },
-        "source": "盘后技术指标主力正式稿 / 交易所官方日交易快讯 CLOSEPRICE",
-        "officialUrl": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261208.dat",
-        "officialUpdatedAt": "2026-12-08 15:04:01 Asia/Shanghai",
-        "reportSha256": "ba046c607d641d3e7d5f8635e9b18883c52308484d846c8af732c08e85f7e7ea",
-        "openInterestChg": 9007,
-        "dailyWriterVerification": "完整开高低收、成交、持仓取自上期所/上期能源2026-12-08官方日交易快讯：SHFE https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261208.dat（update_date 20261208 15:04:01），INE https://www.ine.cn/data/tradedata/future/dailydata/kx20261208.dat（update_date 20261208 15:04:02）。合约按主力口径：RU2705 / NR2702 / BR2701（BR尚未换月）。收盘用 CLOSEPRICE 20050 / 17165 / 16440，不用结算价 20015 / 17155 / 16285。已完成日K含 12 月 7 日 21:00–23:00 夜盘与 12 月 8 日日盘，不含尚未开始的今日夜盘。与盘后技术指标主力正式稿开高低收、成交、持仓一致。未向新浪取数、未运行 refresh.sh；不把新浪 RU0/NR0/BR0 当作连续序列（BR0 已跟踪尚未换月的非主力 BR2702）。"
+        "source": "微信日报撰写者已有留档（非本次新浪实抓）：RU2705 12月9日至16日来自已保存的 RU2705/RU0 日K，12月17日来自当日收盘行情；NR2702、BR2701 12月9日至15日来自12月16日已保存的对应合约日K，12月16日和12月17日来自当日收盘行情",
+        "openInterest": null,
+        "openInterestNote": "本次留档未提供持仓；日K原格式不含持仓字段，未填写持仓"
       },
       "NR": {
         "contract": "NR2702",
-        "continuous": "NR0",
-        "openInterest": 88121.0,
-        "settlement": 17155.0,
         "volumeUnit": "手",
         "units": {
           "price": "元/吨",
-          "volume": "手",
-          "openInterest": "手"
+          "volume": "手"
         },
-        "source": "盘后技术指标主力正式稿 / 交易所官方日交易快讯 CLOSEPRICE",
-        "officialUrl": "https://www.ine.cn/data/tradedata/future/dailydata/kx20261208.dat",
-        "officialUpdatedAt": "2026-12-08 15:04:02 Asia/Shanghai",
-        "reportSha256": "b129de47a58c42227928c2c7e7fb34d716e17330cc2801113f58cc93b59222e9",
-        "openInterestChg": 3799,
-        "dailyWriterVerification": "完整开高低收、成交、持仓取自上期所/上期能源2026-12-08官方日交易快讯：SHFE https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261208.dat（update_date 20261208 15:04:01），INE https://www.ine.cn/data/tradedata/future/dailydata/kx20261208.dat（update_date 20261208 15:04:02）。合约按主力口径：RU2705 / NR2702 / BR2701（BR尚未换月）。收盘用 CLOSEPRICE 20050 / 17165 / 16440，不用结算价 20015 / 17155 / 16285。已完成日K含 12 月 7 日 21:00–23:00 夜盘与 12 月 8 日日盘，不含尚未开始的今日夜盘。与盘后技术指标主力正式稿开高低收、成交、持仓一致。未向新浪取数、未运行 refresh.sh；不把新浪 RU0/NR0/BR0 当作连续序列（BR0 已跟踪尚未换月的非主力 BR2702）。"
+        "source": "微信日报撰写者已有留档（非本次新浪实抓）：RU2705 12月9日至16日来自已保存的 RU2705/RU0 日K，12月17日来自当日收盘行情；NR2702、BR2701 12月9日至15日来自12月16日已保存的对应合约日K，12月16日和12月17日来自当日收盘行情",
+        "openInterest": null,
+        "openInterestNote": "本次留档未提供持仓；日K原格式不含持仓字段，未填写持仓"
       },
       "BR": {
         "contract": "BR2701",
-        "continuous": "BR0",
-        "openInterest": 44546.0,
-        "settlement": 16285.0,
         "volumeUnit": "手",
         "units": {
           "price": "元/吨",
-          "volume": "手",
-          "openInterest": "手"
+          "volume": "手"
         },
-        "source": "盘后技术指标主力正式稿 / 交易所官方日交易快讯 CLOSEPRICE",
-        "officialUrl": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261208.dat",
-        "officialUpdatedAt": "2026-12-08 15:04:01 Asia/Shanghai",
-        "reportSha256": "47f8179694d01d7438d28830202a83de783bfef3a1e3d1559381127233368928",
-        "openInterestChg": 2173,
-        "dailyWriterVerification": "完整开高低收、成交、持仓取自上期所/上期能源2026-12-08官方日交易快讯：SHFE https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261208.dat（update_date 20261208 15:04:01），INE https://www.ine.cn/data/tradedata/future/dailydata/kx20261208.dat（update_date 20261208 15:04:02）。合约按主力口径：RU2705 / NR2702 / BR2701（BR尚未换月）。收盘用 CLOSEPRICE 20050 / 17165 / 16440，不用结算价 20015 / 17155 / 16285。已完成日K含 12 月 7 日 21:00–23:00 夜盘与 12 月 8 日日盘，不含尚未开始的今日夜盘。与盘后技术指标主力正式稿开高低收、成交、持仓一致。未向新浪取数、未运行 refresh.sh；不把新浪 RU0/NR0/BR0 当作连续序列（BR0 已跟踪尚未换月的非主力 BR2702）。"
+        "source": "微信日报撰写者已有留档（非本次新浪实抓）：RU2705 12月9日至16日来自已保存的 RU2705/RU0 日K，12月17日来自当日收盘行情；NR2702、BR2701 12月9日至15日来自12月16日已保存的对应合约日K，12月16日和12月17日来自当日收盘行情",
+        "openInterest": null,
+        "openInterestNote": "本次留档未提供持仓；日K原格式不含持仓字段，未填写持仓"
       }
-    }
+    },
+    "notSinaFetch": true
   },
   "officialSupplementHistory": [
+    {
+      "date": "2026-12-08",
+      "session": "12月7日21:00–23:00夜盘 + 12月8日日盘完整日K；收盘价不使用结算价；不含今晚夜盘",
+      "method": "按盘后技术指标主力正式稿补入，并与交易所官方日交易快讯 CLOSEPRICE 交叉核对；同日覆盖幂等、滚动250条；未向新浪取数",
+      "inputSource": "盘后技术指标主力正式稿 / 交易所官方日交易快讯 CLOSEPRICE",
+      "excelCloseCrossCheck": {
+        "RU": {
+          "officialFlashClose": 20050.0,
+          "indicatorFormalClose": 20050.0,
+          "klineClose": 20050.0,
+          "match": true
+        },
+        "NR": {
+          "officialFlashClose": 17165.0,
+          "indicatorFormalClose": 17165.0,
+          "klineClose": 17165.0,
+          "match": true
+        },
+        "BR": {
+          "officialFlashClose": 16440.0,
+          "indicatorFormalClose": 16440.0,
+          "klineClose": 16440.0,
+          "match": true
+        },
+        "excelFilesNotModified": true,
+        "excelFilesNotOpened": true,
+        "note": "收盘按盘后技术指标主力正式稿，并与官方快讯 CLOSEPRICE 交叉一致；不用结算价。"
+      },
+      "sources": {
+        "RU": {
+          "contract": "RU2705",
+          "continuous": "RU0",
+          "openInterest": 167896.0,
+          "settlement": 20015.0,
+          "volumeUnit": "手",
+          "units": {
+            "price": "元/吨",
+            "volume": "手",
+            "openInterest": "手"
+          },
+          "source": "盘后技术指标主力正式稿 / 交易所官方日交易快讯 CLOSEPRICE",
+          "officialUrl": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261208.dat",
+          "officialUpdatedAt": "2026-12-08 15:04:01 Asia/Shanghai",
+          "reportSha256": "ba046c607d641d3e7d5f8635e9b18883c52308484d846c8af732c08e85f7e7ea",
+          "openInterestChg": 9007,
+          "dailyWriterVerification": "完整开高低收、成交、持仓取自上期所/上期能源2026-12-08官方日交易快讯：SHFE https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261208.dat（update_date 20261208 15:04:01），INE https://www.ine.cn/data/tradedata/future/dailydata/kx20261208.dat（update_date 20261208 15:04:02）。合约按主力口径：RU2705 / NR2702 / BR2701（BR尚未换月）。收盘用 CLOSEPRICE 20050 / 17165 / 16440，不用结算价 20015 / 17155 / 16285。已完成日K含 12 月 7 日 21:00–23:00 夜盘与 12 月 8 日日盘，不含尚未开始的今日夜盘。与盘后技术指标主力正式稿开高低收、成交、持仓一致。未向新浪取数、未运行 refresh.sh；不把新浪 RU0/NR0/BR0 当作连续序列（BR0 已跟踪尚未换月的非主力 BR2702）。"
+        },
+        "NR": {
+          "contract": "NR2702",
+          "continuous": "NR0",
+          "openInterest": 88121.0,
+          "settlement": 17155.0,
+          "volumeUnit": "手",
+          "units": {
+            "price": "元/吨",
+            "volume": "手",
+            "openInterest": "手"
+          },
+          "source": "盘后技术指标主力正式稿 / 交易所官方日交易快讯 CLOSEPRICE",
+          "officialUrl": "https://www.ine.cn/data/tradedata/future/dailydata/kx20261208.dat",
+          "officialUpdatedAt": "2026-12-08 15:04:02 Asia/Shanghai",
+          "reportSha256": "b129de47a58c42227928c2c7e7fb34d716e17330cc2801113f58cc93b59222e9",
+          "openInterestChg": 3799,
+          "dailyWriterVerification": "完整开高低收、成交、持仓取自上期所/上期能源2026-12-08官方日交易快讯：SHFE https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261208.dat（update_date 20261208 15:04:01），INE https://www.ine.cn/data/tradedata/future/dailydata/kx20261208.dat（update_date 20261208 15:04:02）。合约按主力口径：RU2705 / NR2702 / BR2701（BR尚未换月）。收盘用 CLOSEPRICE 20050 / 17165 / 16440，不用结算价 20015 / 17155 / 16285。已完成日K含 12 月 7 日 21:00–23:00 夜盘与 12 月 8 日日盘，不含尚未开始的今日夜盘。与盘后技术指标主力正式稿开高低收、成交、持仓一致。未向新浪取数、未运行 refresh.sh；不把新浪 RU0/NR0/BR0 当作连续序列（BR0 已跟踪尚未换月的非主力 BR2702）。"
+        },
+        "BR": {
+          "contract": "BR2701",
+          "continuous": "BR0",
+          "openInterest": 44546.0,
+          "settlement": 16285.0,
+          "volumeUnit": "手",
+          "units": {
+            "price": "元/吨",
+            "volume": "手",
+            "openInterest": "手"
+          },
+          "source": "盘后技术指标主力正式稿 / 交易所官方日交易快讯 CLOSEPRICE",
+          "officialUrl": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261208.dat",
+          "officialUpdatedAt": "2026-12-08 15:04:01 Asia/Shanghai",
+          "reportSha256": "47f8179694d01d7438d28830202a83de783bfef3a1e3d1559381127233368928",
+          "openInterestChg": 2173,
+          "dailyWriterVerification": "完整开高低收、成交、持仓取自上期所/上期能源2026-12-08官方日交易快讯：SHFE https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261208.dat（update_date 20261208 15:04:01），INE https://www.ine.cn/data/tradedata/future/dailydata/kx20261208.dat（update_date 20261208 15:04:02）。合约按主力口径：RU2705 / NR2702 / BR2701（BR尚未换月）。收盘用 CLOSEPRICE 20050 / 17165 / 16440，不用结算价 20015 / 17155 / 16285。已完成日K含 12 月 7 日 21:00–23:00 夜盘与 12 月 8 日日盘，不含尚未开始的今日夜盘。与盘后技术指标主力正式稿开高低收、成交、持仓一致。未向新浪取数、未运行 refresh.sh；不把新浪 RU0/NR0/BR0 当作连续序列（BR0 已跟踪尚未换月的非主力 BR2702）。"
+        }
+      }
+    },
     {
       "date": "2026-12-07",
       "session": "12月4日21:00–23:00夜盘 + 12月7日日盘完整日K；收盘价不使用结算价；不含今晚夜盘",
@@ -858,15 +1151,39 @@
   ],
   "window": {
     "dropped": {
-      "RU": "2025-11-26",
-      "NR": "2025-11-26",
-      "BR": "2025-11-26"
+      "RU": [
+        "2025-11-27",
+        "2025-11-28",
+        "2025-12-01",
+        "2025-12-02",
+        "2025-12-03",
+        "2025-12-04",
+        "2025-12-05"
+      ],
+      "NR": [
+        "2025-11-27",
+        "2025-11-28",
+        "2025-12-01",
+        "2025-12-02",
+        "2025-12-03",
+        "2025-12-04",
+        "2025-12-05"
+      ],
+      "BR": [
+        "2025-11-27",
+        "2025-11-28",
+        "2025-12-01",
+        "2025-12-02",
+        "2025-12-03",
+        "2025-12-04",
+        "2025-12-05"
+      ]
     },
     "replacedSameDay": {},
     "oldest": {
-      "RU": "2025-11-27",
-      "NR": "2025-11-27",
-      "BR": "2025-11-27"
+      "RU": "2025-12-08",
+      "NR": "2025-12-08",
+      "BR": "2025-12-08"
     }
   }
 }
