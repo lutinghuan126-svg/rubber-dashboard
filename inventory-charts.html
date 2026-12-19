@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>社会库存 · 周环比与月末同比</title>
+<style>
+  body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;margin:0;padding:12px;color:#1f2937;background:#fff}
+  .kpis{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 8px}
+  .kpi{flex:1 1 140px;border:1px solid #e5e7eb;border-radius:10px;padding:10px 12px}
+  .kpi .label{font-size:12px;color:#6b7280}
+  .kpi .value{font-size:22px;font-weight:700;margin-top:2px}
+  .kpi .sub{font-size:12px;color:#6b7280;margin-top:2px}
+  h3{margin:18px 0 4px;font-size:16px}
+  .note{font-size:12px;color:#6b7280;margin:2px 0 6px}
+  #err{color:#b91c1c;font-size:14px}
+</style>
+<script src="plotly.min.js"></script>
+<script>if(!window.Plotly)document.write('<script src="../plotly.min.js"><\/script>');</script>
+</head>
+<body>
+<div class="kpis" id="kpis"></div>
+<h3>图1 · 社会库存周环比（万吨/周）</h3>
+<p class="note">红柱累库、绿柱去库，蓝线为周环比4周均线。2022–2023为重建/插值数据，灰底标注，周环比已被平滑。</p>
+<div id="chart1"></div>
+<h3>图2 · 月末库存同比热力图（%）</h3>
+<p class="note">月末取当月最后一个周度观测，同比为与上年同月月末比较；未走完的当月留空。红色同比增加，绿色同比减少。</p>
+<div id="chart2"></div>
+<p id="err"></p>
+<script>
+// 数据直接读看板已发布的 view-0.json（第一张图=中国天然橡胶社会库存，
+// 各年一条 trace，customdata 为真实日期）。看板数据同步更新后，本页自动跟随，
+// 不需要单独的数据文件或同步流程。本文件放在仓库根目录或 assets/ 下均可。
+async function loadRows(){
+  let v=null,lastErr=null;
+  for(const url of ['view-0.json','../view-0.json']){
+    try{ const r=await fetch(url); if(r.ok){ v=await r.json(); break; } }catch(e){ lastErr=e; }
+  }
+  if(!v) throw lastErr||new Error('view-0.json 读取失败');
+  const graphs=[];
+  (function walk(o){
+    if(Array.isArray(o)) o.forEach(walk);
+    else if(o&&typeof o==='object'){
+      if(o.type==='Graph') graphs.push(o);
+      Object.values(o).forEach(walk);
+    }
+  })(v);
+  const fig=graphs[0].props.figure; // 01/社会库存 第一张：中国天然橡胶社会库存
+  const rows=[];
+  for(const d of fig.data){
+    let ys=d.y;
+    if(ys&&typeof ys==='object'&&ys.bdata){ // Plotly 二进制编码的 float64
+      const bin=atob(ys.bdata), buf=new ArrayBuffer(bin.length), u8=new Uint8Array(buf);
+      for(let i=0;i<bin.length;i++) u8[i]=bin.charCodeAt(i);
+      ys=Array.from(new Float64Array(buf));
+    }
+    (d.customdata||[]).forEach((dt,i)=>{ if(ys[i]!=null&&isFinite(ys[i])) rows.push({date:dt,value:ys[i]}); });
+  }
+  rows.sort((a,b)=>a.date<b.date?-1:1);
+  return rows;
+}
+const fmt=(x,d=1)=>(x>0?'+':'')+x.toFixed(d);
+(async()=>{
+  try{
+    const rows=await loadRows();
+    const dates=rows.map(r=>r.date), vals=rows.map(r=>r.value);
+    const chg=vals.map((v,i)=>i?v-vals[i-1]:null);
+    const ma4=chg.map((_,i)=>i>=4?(chg[i]+chg[i-1]+chg[i-2]+chg[i-3])/4:null);
+    const n=rows.length, last=rows[n-1];
+    const cum4=vals[n-1]-vals[n-5];
+    const yoy52=n>52?(vals[n-1]/vals[n-53]-1)*100:null;
+    document.getElementById('kpis').innerHTML=[
+      ['最新社会库存',last.value.toFixed(1)+' 万吨',last.date],
+      ['最新周环比',fmt(chg[n-1])+' 万吨','4周均线 '+fmt(ma4[n-1],2)+' 万吨/周'],
+      ['近4周累计',fmt(cum4,2)+' 万吨',''],
+      ['最新周同比（52周前）',yoy52==null?'—':fmt(yoy52)+'%',n>52?dates[n-53]+' '+vals[n-53].toFixed(1)+' 万吨':'']
+    ].map(k=>`<div class="kpi"><div class="label">${k[0]}</div><div class="value">${k[1]}</div><div class="sub">${k[2]}</div></div>`).join('');
+
+    Plotly.newPlot('chart1',[
+      {type:'bar',x:dates.slice(1),y:chg.slice(1),name:'周环比',
+       marker:{color:chg.slice(1).map(c=>c>0?'rgba(220,38,38,.82)':c<0?'rgba(22,163,74,.82)':'rgba(156,163,175,.82)')},
+       hovertemplate:'%{x}<br>周环比 %{y:+.2f} 万吨<extra></extra>'},
+      {type:'scatter',mode:'lines',x:dates,y:ma4,name:'4周均线',
+       line:{color:'#2563eb',width:2},hovertemplate:'%{x}<br>4周均线 %{y:+.2f} 万吨/周<extra></extra>'}
+    ],{
+      height:460,margin:{l:52,r:16,t:24,b:44},barmode:'relative',hovermode:'x unified',
+      yaxis:{title:'万吨/周',zeroline:true,zerolinewidth:2,gridcolor:'#eef2f7'},
+      xaxis:{tickformat:'%Y',dtick:'M12'},
+      shapes:[{type:'rect',xref:'x',yref:'paper',x0:dates[0],x1:'2024-01-01',y0:0,y1:1,
+               fillcolor:'rgba(148,163,184,.14)',line:{width:0},layer:'below'}],
+      legend:{orientation:'h',y:1.08}
+    },{responsive:true,displaylogo:false});
+
+    // 月末 = 当月最后一个周度观测；若最新观测之后同月还会有下一周观测，当月视为未走完，留空
+    const monthEnd={};
+    rows.forEach(r=>{ monthEnd[r.date.slice(0,7)]=r; });
+    const lastDate=new Date(last.date+'T00:00:00');
+    const nextWeek=new Date(lastDate.getTime()+7*864e5);
+    const incomplete = nextWeek.getMonth()===lastDate.getMonth() ? last.date.slice(0,7) : null;
+    const years=[...new Set(rows.map(r=>r.date.slice(0,4)))].sort();
+    const z=[],text=[],custom=[];
+    years.forEach(y=>{
+      const zr=[],tr=[],cr=[];
+      for(let m=1;m<=12;m++){
+        const ym=`${y}-${String(m).padStart(2,'0')}`, prev=`${+y-1}-${String(m).padStart(2,'0')}`;
+        if(monthEnd[ym]&&monthEnd[prev]&&ym!==incomplete){
+          const pct=(monthEnd[ym].value/monthEnd[prev].value-1)*100;
+          zr.push(pct); tr.push(fmt(pct)+'%'); cr.push(`${ym} 月末 ${monthEnd[ym].value.toFixed(1)} 万吨（${monthEnd[ym].date}）`);
+        }else{ zr.push(null); tr.push('—'); cr.push(ym+(ym===incomplete?' 未走完':'')); }
+      }
+      z.push(zr); text.push(tr); custom.push(cr);
+    });
+    Plotly.newPlot('chart2',[{
+      type:'heatmap',x:['1月','2月','3月','4月','5月','6月','7月','8月','9月','10月','11月','12月'],
+      y:years,z:z,text:text,texttemplate:'%{text}',customdata:custom,
+      colorscale:[[0,'#15803d'],[0.5,'#ffffff'],[1,'#dc2626']],zmin:-15,zmax:15,
+      hovertemplate:'%{customdata}<br>同比 %{z:+.1f}%<extra></extra>',
+      colorbar:{title:'同比 %'}
+    }],{
+      height:60+years.length*52,margin:{l:52,r:16,t:24,b:40},
+      yaxis:{autorange:'reversed'}
+    },{responsive:true,displaylogo:false});
+  }catch(e){
+    document.getElementById('err').textContent='库存图数据读取失败：'+e.message;
+  }
+})();
+</script>
+</body>
+</html>
