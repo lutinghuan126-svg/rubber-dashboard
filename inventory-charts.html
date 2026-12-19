@@ -20,12 +20,12 @@
 </head>
 <body>
 <div class="kpis" id="kpis"></div>
-<h3>图1 · 社会库存周环比（万吨/周）</h3>
+<section><h3>图1 · 社会库存周环比（万吨/周）</h3>
 <p class="note">红柱累库、绿柱去库，蓝线为周环比4周均线。2022–2023为重建/插值数据，灰底标注，周环比已被平滑。</p>
 <div id="chart1"></div>
-<h3>图2 · 月末库存同比热力图（%）</h3>
+</section><section><h3>图2 · 月末库存同比热力图（%）</h3>
 <p class="note">月末取当月最后一个周度观测，同比为与上年同月月末比较；未走完的当月留空。红色同比增加，绿色同比减少。</p>
-<div id="chart2"></div>
+<div id="chart2"></div></section>
 <p id="err"></p>
 <script>
 // 数据直接读看板已发布的 view-0.json（第一张图=中国天然橡胶社会库存，
@@ -125,5 +125,6 @@ const fmt=(x,d=1)=>(x>0?'+':'')+x.toFixed(d);
   }
 })();
 </script>
+<script src="inventory-screen.js"></script>
 </body>
 </html>
